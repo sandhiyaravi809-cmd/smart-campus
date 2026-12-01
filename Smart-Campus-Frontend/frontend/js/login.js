@@ -1,0 +1,1 @@
+document.getElementById('loginForm').addEventListener('submit',function(e){e.preventDefault();const email=document.getElementById('email').value.trim();const role=document.getElementById('role').value;if(!email||!role)return;localStorage.setItem('campusUser',JSON.stringify({email,role}));window.location.href='dashboard.html';});
